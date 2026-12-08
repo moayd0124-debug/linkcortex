@@ -1,0 +1,47 @@
+:root{--bg:#070b14;--card:#0f1626;--line:#1e2a44;--tx:#e8eefc;--mut:#8b9bbd;--acc:#2ee6c5;--acc2:#4c8dff;--bad:#ff5d73;--ok:#36e08a;--sim:#ffb547}
+*{box-sizing:border-box}
+html,body{margin:0;background:radial-gradient(1200px 600px at 80% -10%,#12305a55,transparent),var(--bg);color:var(--tx);font:16px/1.55 "Segoe UI",Tahoma,"Noto Sans Arabic",system-ui,sans-serif;min-height:100%}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#070b14e6;backdrop-filter:blur(8px);z-index:5}
+.brand{display:flex;gap:10px;align-items:center}
+h1{margin:0;font-size:20px;letter-spacing:.3px;background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+header p{margin:0;font-size:12px;color:var(--mut)}
+.hdr{display:flex;gap:10px;align-items:center}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--mut)}.dot.on{background:var(--ok);box-shadow:0 0 10px var(--ok)}.dot.off{background:var(--bad);box-shadow:0 0 10px var(--bad)}
+.tabs{display:flex;gap:6px;padding:10px 12px}
+.tab{flex:1;background:transparent;border:1px solid var(--line);color:var(--mut);padding:9px;border-radius:12px;font-weight:600}
+.tab.on{color:var(--tx);border-color:var(--acc);background:#2ee6c514}
+main{padding:4px 14px 40px;max-width:640px;margin:0 auto}
+.lbl{display:block;color:var(--mut);font-size:14px;margin:10px 2px 6px}
+textarea{width:100%;background:var(--card);border:1px solid var(--line);color:var(--tx);border-radius:14px;padding:12px;font:inherit;resize:vertical}
+textarea:focus{outline:2px solid #2ee6c566}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+button{font:inherit;cursor:pointer;border-radius:14px;padding:11px 16px;border:1px solid var(--line);background:var(--card);color:var(--tx);font-weight:600}
+button.primary{background:linear-gradient(90deg,var(--acc),var(--acc2));color:#04111a;border:0;flex:1}
+button.ghost{background:transparent;padding:6px 10px}
+.card{background:linear-gradient(180deg,#121b2f,#0d1422);border:1px solid var(--line);border-radius:18px;padding:14px 16px;margin:12px 0;animation:in .35s ease}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1}}
+.card h3{margin:0 0 8px;font-size:13px;color:var(--mut);font-weight:600;text-transform:uppercase;letter-spacing:.6px}
+.big{font-size:21px;font-weight:700}
+.cause{border-color:#ff5d7355}.cause.good,.good{border-color:#36e08a77}.badc{border-color:#ff5d7377}
+.verdict.good .big{color:var(--ok)}.verdict.badc .big{color:var(--bad)}
+.step{border-color:#2ee6c566}.stepText{font-size:17px}
+.conf{color:var(--acc);font-weight:600;font-size:14px}
+.ev{list-style:none;margin:0;padding:0}.ev li{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:6px 0;font-size:14px}.ev li span{color:var(--mut)}
+.ok{color:var(--ok)}.bad{color:var(--bad)}
+.trace{list-style:none;padding:0;margin:8px 0 0;font-family:Consolas,monospace;font-size:12px;direction:ltr;text-align:left}.trace li{color:var(--mut);padding:2px 0}.trace li.hit{color:var(--acc)}.trace small{opacity:.7}
+summary{cursor:pointer;color:var(--mut);font-size:13px}
+.pill{display:inline-block;padding:2px 10px;border-radius:99px;background:#4c8dff22;border:1px solid #4c8dff55;font-size:12px;margin:2px}
+.pill.sim{background:#ffb54722;border-color:var(--sim);color:var(--sim)}
+.understood{margin:6px 2px;color:var(--mut);font-size:14px}
+.muted{color:var(--mut);font-size:14px}.foot{text-align:center;margin-top:24px}
+.faults{display:grid;gap:8px}.fault{text-align:start}.fault.on{border-color:var(--sim);background:#ffb54714}
+.fixchk{display:flex;gap:8px;align-items:center;margin-top:8px;color:var(--sim)}
+#modal{position:fixed;inset:0;background:#000b;display:flex;align-items:center;justify-content:center;z-index:9;padding:16px}
+#modal[hidden]{display:none}
+.modalCard{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;width:100%;max-width:420px;max-height:92vh;overflow:auto;position:relative}
+.x{position:absolute;top:8px;inset-inline-end:8px}
+.qr{background:#fff;border-radius:14px;padding:10px;margin:8px auto;max-width:300px}.qr svg{width:100%;height:auto;display:block}
+.mono{font-family:Consolas,monospace;text-align:center;color:var(--acc)}
+.code{font-family:Consolas,monospace;font-size:11px;direction:ltr}
+video{width:100%;border-radius:14px}
+.pulse{animation:pl 1s infinite alternate}@keyframes pl{to{opacity:.4}}

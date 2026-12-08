@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+*.log
+video/remotion/public/tr/
+video/remotion/public/*.wav
+video/remotion/public/*.ttf
+deck/visuals/*.html
+video/remotion/.remotion/
+android/out/

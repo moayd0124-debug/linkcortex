@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070b14">
+<title>LinkCortex</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><img src="icon.svg" alt="" width="34" height="34"><div><h1>LinkCortex</h1><p data-t="tagline"></p></div></div>
+  <div class="hdr"><span id="simBadge" class="pill sim" hidden data-t="simOn"></span><span id="net" class="dot"></span><button id="langBtn" class="ghost">EN</button></div>
+</header>
+
+<nav class="tabs">
+  <button class="tab on" data-tab="customer" data-t="tabC"></button>
+  <button class="tab" data-tab="helper" data-t="tabH"></button>
+  <button class="tab" data-tab="judge" data-t="tabJ"></button>
+</nav>
+
+<main>
+  <section id="customer" class="pane">
+    <label class="lbl" data-t="ask"></label>
+    <textarea id="say" rows="3"></textarea>
+    <div class="row"><button id="diag" class="primary" data-t="diagnose"></button></div>
+    <div id="understood" class="understood"></div>
+    <div id="out"></div>
+    <p class="muted foot" data-t="privacy"></p>
+  </section>
+
+  <section id="helper" class="pane" hidden>
+    <p class="muted" data-t="helperIntro"></p>
+    <div class="row"><button id="hscan" class="primary" data-t="scan"></button></div>
+    <label class="lbl" data-t="paste"></label>
+    <textarea id="hpaste" rows="2" class="code"></textarea>
+    <div class="row"><button id="hopen" data-t="open"></button></div>
+    <div id="hout"></div>
+  </section>
+
+  <section id="judge" class="pane" hidden>
+    <p class="muted" data-t="judgeIntro"></p>
+    <div id="judgeList" class="faults"></div>
+  </section>
+</main>
+
+<div id="modal" hidden><div class="modalCard"><button id="modalClose" class="ghost x">✕</button><div id="modalBody"></div></div></div>
+
+<script src="vendor/qrcode.js"></script>
+<script src="vendor/jsQR.js"></script>
+<script src="rules.js"></script>
+<script src="understand.js"></script>
+<script src="agents.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

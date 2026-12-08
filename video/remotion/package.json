@@ -1,0 +1,11 @@
+{
+  "name": "linkcortex-film",
+  "private": true,
+  "dependencies": {
+    "@remotion/cli": "4.0.508",
+    "@remotion/fonts": "4.0.508",
+    "remotion": "4.0.508",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}
